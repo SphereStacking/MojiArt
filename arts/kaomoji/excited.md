@@ -9,4 +9,6 @@ keywords:
   - 興奮
 category: emotion
 ---
+```text
 (ﾟ∀ﾟ)
+```

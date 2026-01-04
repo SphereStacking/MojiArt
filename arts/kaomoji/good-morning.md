@@ -9,4 +9,6 @@ keywords:
   - おはようございます
 category: greeting
 ---
+```text
 (。・ω・)ノ゙
+```

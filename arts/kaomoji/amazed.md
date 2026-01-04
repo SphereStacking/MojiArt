@@ -9,4 +9,6 @@ keywords:
   - 驚き
 category: emotion
 ---
+```text
 (゜o゜)
+```

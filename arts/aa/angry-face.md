@@ -9,9 +9,11 @@ keywords:
   - ムキー
 category: emotion
 ---
-　　　　　　　 ムキー！
+```text
+ムキー！
 　　　　　∧∧
 　　　　（#ﾟДﾟ）
 　　　　⊂　　 つ
 　　　　 人　 Y
 　　　　し'（＿）
+```

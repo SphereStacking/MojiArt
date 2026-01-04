@@ -10,4 +10,6 @@ keywords:
   - がっかり
 category: emotion
 ---
+```text
 (´-ω-`)
+```

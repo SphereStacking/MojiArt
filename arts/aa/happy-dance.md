@@ -10,7 +10,9 @@ keywords:
   - 嬉しい
 category: emotion
 ---
-　　　 ∧∧
+```text
+∧∧
 　　　(ﾟ∀ﾟ)　ﾌﾞﾝﾌﾞﾝ
 　　ヽ(　　)ノ
 　　　>　>
+```

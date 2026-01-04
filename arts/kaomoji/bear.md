@@ -8,4 +8,6 @@ keywords:
   - くま
 category: animal
 ---
+```text
 (・(ェ)・)
+```

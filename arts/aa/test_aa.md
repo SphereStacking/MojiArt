@@ -6,6 +6,8 @@ keywords:
   - test
 category: decoration
 ---
+```text
 ╔═══════╗
 ║ TEST  ║
 ╚═══════╝
+```

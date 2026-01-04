@@ -9,4 +9,6 @@ keywords:
   - うーん
 category: action
 ---
+```text
 (´-`).｡oO
+```

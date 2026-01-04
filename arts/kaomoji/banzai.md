@@ -10,4 +10,6 @@ keywords:
   - 喜び
 category: emotion
 ---
+```text
 ＼(^o^)／
+```

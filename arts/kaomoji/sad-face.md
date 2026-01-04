@@ -10,4 +10,6 @@ keywords:
   - 落ち込む
 category: emotion
 ---
+```text
 (´・ω・`)
+```

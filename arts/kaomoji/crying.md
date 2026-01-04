@@ -10,4 +10,6 @@ keywords:
   - 悲しい
 category: emotion
 ---
+```text
 (´;ω;`)
+```

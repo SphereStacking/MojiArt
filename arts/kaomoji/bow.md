@@ -11,4 +11,6 @@ keywords:
   - ありがとう
 category: greeting
 ---
+```text
 m(_ _)m
+```

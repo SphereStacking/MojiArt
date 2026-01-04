@@ -6,4 +6,6 @@ keywords:
   - test
 category: emotion
 ---
+```text
 (^_^)
+```

@@ -11,9 +11,11 @@ keywords:
   - engineer
 category: symbol
 ---
-　　　 ┌─┐
+```text
+┌─┐
 　　　 │●│
 　　　 └─┤
 　　　　 _|＿_
 　　　／　　　　＼
 　　　 ￣￣￣￣
+```

@@ -9,4 +9,6 @@ keywords:
   - 踊る
 category: action
 ---
+```text
 ヾ(⌐■_■)ノ♪
+```

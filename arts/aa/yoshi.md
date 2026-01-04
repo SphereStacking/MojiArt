@@ -12,8 +12,10 @@ keywords:
   - genba
 category: people
 ---
-　 ∧∧
+```text
+∧∧
 （ ﾟдﾟ）  ヨシ！
 　ﾉ　ﾉ
 （＿_Ｌ
 　 　＞＞
+```

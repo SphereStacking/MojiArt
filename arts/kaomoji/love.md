@@ -9,4 +9,6 @@ keywords:
   - 愛
 category: emotion
 ---
+```text
 (´,,•ω•,,)♡
+```

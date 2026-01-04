@@ -10,4 +10,6 @@ keywords:
   - 号泣
 category: emotion
 ---
+```text
 (T_T)
+```

@@ -10,4 +10,6 @@ keywords:
   - やったー
 category: emotion
 ---
+```text
 (´∀`)
+```

@@ -10,4 +10,6 @@ keywords:
   - 寂しい
 category: emotion
 ---
+```text
 ( ´・・)
+```

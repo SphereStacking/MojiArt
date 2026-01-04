@@ -9,4 +9,6 @@ keywords:
   - 嬉しい
 category: emotion
 ---
+```text
 (≧▽≦)
+```

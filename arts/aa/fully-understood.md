@@ -10,4 +10,6 @@ keywords:
   - プログラマー
 category: emotion
 ---
-　完　全　に　理　解　し　た
+```text
+完　全　に　理　解　し　た
+```

@@ -9,4 +9,6 @@ keywords:
   - 恥ずかしい
 category: emotion
 ---
+```text
 (*´ω`*)
+```

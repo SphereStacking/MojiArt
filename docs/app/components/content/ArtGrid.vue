@@ -31,8 +31,12 @@ function extractTextFromBody(body: any): string {
     return nodes.map((node: any) => {
       if (typeof node === 'string') return node
       if (Array.isArray(node)) {
-        const [tag, _attrs, ...children] = node
+        const [tag, attrs, ...children] = node
         if (tag === 'br') return ''
+        // For pre/code blocks, use the code attribute which preserves whitespace
+        if (tag === 'pre' && attrs?.code) {
+          return attrs.code
+        }
         return extractText(children)
       }
       return ''

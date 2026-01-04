@@ -9,8 +9,10 @@ keywords:
   - ショック
 category: emotion
 ---
-　　　　　 ∧∧
+```text
+∧∧
 　　　　Σ(ﾟДﾟ;)　ﾋｨｨｨ
 　　　　 ⊂　　⊃
 　　　　　|　 |
 　　　　　し⌒Ｊ
+```

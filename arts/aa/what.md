@@ -12,6 +12,7 @@ keywords:
   - ""
 category: meme
 ---
+```text
 ┏━━━━━┓
 ┃　　　　　┃
 ┃　┏━┓　┃
@@ -25,3 +26,4 @@ category: meme
 　　　〇
 　　　ｏ
 　　　　(・д・)
+```

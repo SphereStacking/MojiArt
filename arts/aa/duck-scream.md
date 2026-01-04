@@ -11,6 +11,7 @@ keywords:
   - meme
 category: meme
 ---
+```text
 　　　　　＿
 　 　 ／　／
 　　 | 　 |
@@ -23,3 +24,4 @@ category: meme
 　 》　　　　　　　 }
 　/　　　　　　　　/
  /
+```

@@ -10,4 +10,6 @@ keywords:
   - engineer
 category: people
 ---
+```text
 (　´_ゝ`)φ___
+```

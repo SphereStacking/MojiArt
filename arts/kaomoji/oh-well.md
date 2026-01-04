@@ -8,4 +8,6 @@ keywords:
   - しょうがない
 category: emotion
 ---
+```text
 ┐(´д`)┌
+```

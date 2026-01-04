@@ -10,4 +10,6 @@ keywords:
   - さようなら
 category: greeting
 ---
+```text
 (^_^)/
+```

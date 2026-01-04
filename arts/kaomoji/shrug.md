@@ -9,4 +9,6 @@ keywords:
   - わからない
 category: action
 ---
+```text
 ¯\_(ツ)_/¯
+```

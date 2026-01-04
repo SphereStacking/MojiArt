@@ -51,8 +51,9 @@ npm run build           # nuxt build --extends docus
 - `Kaomoji`: Main data interface with text, localized name, keywords, type, category
 
 ### Adding New Art
-Add a Markdown file to `arts/kaomoji/` (1-line) or `arts/aa/` (multi-line):
-```md
+Add a Markdown file to `arts/kaomoji/` (1-line) or `arts/aa/` (multi-line).
+Wrap the art text in a code block to preserve leading whitespace:
+````md
 ---
 name:
   ja: にっこり
@@ -62,9 +63,10 @@ keywords:
   - happy
 category: emotion
 ---
+```text
 (^_^)
 ```
-The art text goes in the body (after the frontmatter), which preserves leading whitespace for center-aligned ASCII art.
+````
 
 ### File Naming Convention
 Use 2-word kebab-case names to avoid conflicts:

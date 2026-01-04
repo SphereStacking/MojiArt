@@ -9,4 +9,6 @@ keywords:
   - 不機嫌
 category: emotion
 ---
+```text
 ( ˘•ω•˘ )
+```

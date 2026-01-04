@@ -9,4 +9,6 @@ keywords:
   - 照れ
 category: emotion
 ---
+```text
 (〃▽〃)
+```

@@ -9,4 +9,6 @@ keywords:
   - 怒り
 category: emotion
 ---
+```text
 ヽ(`Д´)ノ
+```

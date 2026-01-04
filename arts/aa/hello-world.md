@@ -9,6 +9,8 @@ keywords:
   - engineer
 category: meme
 ---
+```text
 ┌─────────────────────────────┐
 │  🖥️  HELLO, WORLD!          │
 └─────────────────────────────┘
+```

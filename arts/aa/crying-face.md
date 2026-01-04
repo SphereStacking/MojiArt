@@ -10,8 +10,10 @@ keywords:
   - 涙
 category: emotion
 ---
-　　　　;　　';
+```text
+;　　';
 　　　　|ﾟ　ﾟ|
 　　　（ﾉД`)・ﾟ・。
 　　　　(　　)
 　　　　く く
+```

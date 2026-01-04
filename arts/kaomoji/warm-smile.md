@@ -10,4 +10,6 @@ keywords:
   - にこにこ
 category: emotion
 ---
+```text
 (*^-^*)
+```

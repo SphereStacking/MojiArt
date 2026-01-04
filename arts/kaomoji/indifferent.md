@@ -8,4 +8,6 @@ keywords:
   - 無関心
 category: emotion
 ---
+```text
 ( ´_ゝ`)
+```

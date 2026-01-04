@@ -9,4 +9,6 @@ keywords:
   - 胸キュン
 category: emotion
 ---
+```text
 ♡(ӦｖӦ｡)
+```

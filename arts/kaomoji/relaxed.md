@@ -9,4 +9,6 @@ keywords:
   - 穏やか
 category: emotion
 ---
+```text
 (´ω`)
+```

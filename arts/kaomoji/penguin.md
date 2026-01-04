@@ -8,4 +8,6 @@ keywords:
   - ぺんぎん
 category: animal
 ---
+```text
 🐧(・◇・)
+```

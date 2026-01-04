@@ -13,9 +13,13 @@ function extractTextFromBody(body: any): string {
       }
       // Minimark tuple: [tag, attrs, ...children]
       if (Array.isArray(node)) {
-        const [tag, _attrs, ...children] = node
+        const [tag, attrs, ...children] = node
         // Skip br tags - newlines are already in text
         if (tag === 'br') return ''
+        // For pre/code blocks, use the code attribute which preserves whitespace
+        if (tag === 'pre' && attrs?.code) {
+          return attrs.code
+        }
         return extractText(children)
       }
       return ''

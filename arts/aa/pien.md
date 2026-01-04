@@ -11,4 +11,6 @@ keywords:
   - つらい
 category: emotion
 ---
+```text
 ₍₍⁽⁽(ી( ･◡･ )ʃ)₎₎⁾⁾
+```

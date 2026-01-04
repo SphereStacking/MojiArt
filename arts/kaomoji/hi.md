@@ -10,4 +10,6 @@ keywords:
   - こんにちは
 category: greeting
 ---
+```text
 (´・ω・)ノ
+```

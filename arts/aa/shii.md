@@ -10,8 +10,10 @@ keywords:
   - aa
 category: character
 ---
-　 ∧,,∧
+```text
+∧,,∧
 ミ,,ﾟДﾟ彡
 　∪　∪
 　～｜　｜
 　　∪∪
+```

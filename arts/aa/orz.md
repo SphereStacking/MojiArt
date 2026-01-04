@@ -10,4 +10,6 @@ keywords:
   - aa
 category: emotion
 ---
-　　　　○|￣|＿
+```text
+○|￣|＿
+```

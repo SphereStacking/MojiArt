@@ -10,4 +10,6 @@ keywords:
   - プログラマー
 category: emotion
 ---
-　何　も　わ　か　ら　な　い
+```text
+何　も　わ　か　ら　な　い
+```

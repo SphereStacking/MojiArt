@@ -10,4 +10,6 @@ keywords:
   - 寝る
 category: action
 ---
+```text
 ( ˘ω˘ )zzZ
+```

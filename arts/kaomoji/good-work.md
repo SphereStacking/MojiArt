@@ -8,4 +8,6 @@ keywords:
   - お疲れ様
 category: greeting
 ---
+```text
 ( ´_ゝ`)ノ
+```

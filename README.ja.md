@@ -16,12 +16,12 @@ ASCII Art Search 拡張（公開準備中）
 
 ## 顔文字・アスキーアートの追加方法
 
-PRで `arts/` ディレクトリにYAMLファイルを追加するだけで、顔文字を追加できます。
+PRで `arts/` ディレクトリにMarkdownファイルを追加するだけで、顔文字を追加できます。
 
 ### ファイル形式
 
-```yaml
-text: (^_^)
+````md
+---
 name:
   ja: にっこり
   en: Smile
@@ -30,7 +30,11 @@ keywords:
   - happy
   - 笑顔
 category: happy
+---
+```text
+(^_^)
 ```
+````
 
 ### カテゴリ
 

@@ -11,4 +11,6 @@ keywords:
   - aa
 category: emotion
 ---
+```text
 ｷﾀ━━━━━━(ﾟ∀ﾟ)━━━━━━ !!!!!
+```

@@ -9,4 +9,6 @@ keywords:
   - 顔
 category: meme
 ---
+```text
 ( ͡° ͜ʖ ͡°)
+```

@@ -16,12 +16,12 @@ ASCII Art Search extension (coming soon)
 
 ## How to Add Kaomoji/ASCII Art
 
-Simply add a YAML file to the `arts/` directory via PR.
+Simply add a Markdown file to the `arts/` directory via PR.
 
 ### File Format
 
-```yaml
-text: (^_^)
+````md
+---
 name:
   ja: にっこり
   en: Smile
@@ -30,7 +30,11 @@ keywords:
   - happy
   - 笑顔
 category: happy
+---
+```text
+(^_^)
 ```
+````
 
 ### Categories
 

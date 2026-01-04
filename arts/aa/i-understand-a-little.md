@@ -10,4 +10,6 @@ keywords:
   - ダニングクルーガー
 category: emotion
 ---
-　ち　ょ　っ　と　わ　か　る
+```text
+ち　ょ　っ　と　わ　か　る
+```
