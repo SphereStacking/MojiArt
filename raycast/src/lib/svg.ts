@@ -87,13 +87,17 @@ export function generateSvgDataUri(text: string): string {
     const centerY = viewBoxSize / 2 + fontSize * 0.35;
     textElements = `<text x="${viewBoxSize / 2}" y="${centerY}" text-anchor="middle" fill="${textColor}">${escapeXml(text)}</text>`;
   } else {
-    // Multi-line: center the block
+    // Multi-line: center the block as a whole, preserving leading whitespace
     const totalHeight = lines.length * lineHeightPx;
     const startY = (viewBoxSize - totalHeight) / 2 + fontSize * 0.85;
+    // Calculate block width and center offset
+    const blockWidth = maxLineWidth * charWidthHalf * (fontSize / baseFontSize);
+    const startX = (viewBoxSize - blockWidth) / 2;
     textElements = lines
       .map((line, index) => {
         const y = startY + index * lineHeightPx;
-        return `<text x="${viewBoxSize / 2}" y="${y}" text-anchor="middle" fill="${textColor}">${escapeXml(line)}</text>`;
+        // Use text-anchor="start" to preserve leading whitespace
+        return `<text x="${startX}" y="${y}" text-anchor="start" fill="${textColor}">${escapeXml(line)}</text>`;
       })
       .join("");
   }
@@ -139,14 +143,15 @@ export function generatePreviewSvgDataUri(text: string): string {
   const scaledContentWidth = contentWidth * scale;
   const scaledContentHeight = contentHeight * scale;
 
-  // Center the content
+  // Center the block as a whole, preserving leading whitespace
   const offsetX = (outputWidth - scaledContentWidth) / 2;
   const offsetY = (outputHeight - scaledContentHeight) / 2 + scaledFontSize * 0.8;
 
   const textElements = lines
     .map((line, index) => {
       const y = offsetY + index * scaledLineHeight;
-      return `<text x="${offsetX}" y="${y}" fill="#ffffff">${escapeXml(line)}</text>`;
+      // Use text-anchor="start" to preserve leading whitespace
+      return `<text x="${offsetX}" y="${y}" text-anchor="start" fill="#ffffff">${escapeXml(line)}</text>`;
     })
     .join("");
 
