@@ -37,3 +37,11 @@ Want to contribute? Submit a new art on GitHub.
   Submit Art
   :::
 ::
+
+::u-page-section
+#title
+Copyright Notice
+
+#description
+Content in this project consists of community contributions and collected materials. We respect copyright. If you are the original creator, please contact us via Issue. We will accommodate your request, whether it's adding proper credit or removing the content.
+::

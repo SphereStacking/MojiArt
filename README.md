@@ -41,6 +41,12 @@ category: happy
 - `arts/kaomoji/` - Kaomoji (single line)
 - `arts/aa/` - ASCII Art (multi-line)
 
+## Copyright Notice
+
+Content in this project consists of community contributions and collected materials.
+We respect copyright. If you are the original creator, please contact us via Issue.
+We will accommodate your request, whether it's adding proper credit or removing the content.
+
 ## License
 
 MIT
