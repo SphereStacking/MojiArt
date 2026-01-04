@@ -21,8 +21,10 @@ export default defineNuxtConfig({
   },
 
   // Pre-render API route to avoid SQLite issues on serverless
-  routeRules: {
-    '/api/v1/arts': { prerender: true },
+  $production: {
+    routeRules: {
+      '/api/v1/arts': { prerender: true },
+    },
   },
 
   compatibilityDate: '2024-07-11',

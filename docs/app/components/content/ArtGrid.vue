@@ -23,6 +23,25 @@ interface Art {
   category: string
 }
 
+// Extract text from minimark body
+function extractTextFromBody(body: any): string {
+  if (!body?.value) return ''
+
+  const extractText = (nodes: any[]): string => {
+    return nodes.map((node: any) => {
+      if (typeof node === 'string') return node
+      if (Array.isArray(node)) {
+        const [tag, _attrs, ...children] = node
+        if (tag === 'br') return ''
+        return extractText(children)
+      }
+      return ''
+    }).join('')
+  }
+
+  return extractText(body.value).trim()
+}
+
 const search = ref('')
 const selectedCategory = ref<string>(props.category || '')
 const selectedType = ref<'all' | 'kaomoji' | 'aa'>(props.type || 'all')
@@ -51,13 +70,21 @@ const allArts = computed(() => {
 
   if (type === 'all' || type === 'kaomoji') {
     if (kaomojiArts.value) {
-      arts.push(...kaomojiArts.value.map(e => ({ ...e, id: `kaomoji-${e.id}` } as Art)))
+      arts.push(...kaomojiArts.value.map(e => ({
+        ...e,
+        id: `kaomoji-${e.id}`,
+        text: extractTextFromBody(e.body)
+      } as Art)))
     }
   }
 
   if (type === 'all' || type === 'aa') {
     if (aaArts.value) {
-      arts.push(...aaArts.value.map(e => ({ ...e, id: `aa-${e.id}` } as Art)))
+      arts.push(...aaArts.value.map(e => ({
+        ...e,
+        id: `aa-${e.id}`,
+        text: extractTextFromBody(e.body)
+      } as Art)))
     }
   }
 

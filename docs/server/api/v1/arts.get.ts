@@ -1,5 +1,30 @@
 import { queryCollection } from '@nuxt/content/server'
 
+// Extract raw text from markdown body (minimark format)
+// Minimark format: { type: 'minimark', value: [[tag, attrs, ...children], ...] }
+function extractTextFromBody(body: any): string {
+  if (!body?.value) return ''
+
+  const extractText = (nodes: any[]): string => {
+    return nodes.map((node: any) => {
+      // String content
+      if (typeof node === 'string') {
+        return node
+      }
+      // Minimark tuple: [tag, attrs, ...children]
+      if (Array.isArray(node)) {
+        const [tag, _attrs, ...children] = node
+        // Skip br tags - newlines are already in text
+        if (tag === 'br') return ''
+        return extractText(children)
+      }
+      return ''
+    }).join('')
+  }
+
+  return extractText(body.value).trim()
+}
+
 export default defineEventHandler(async (event) => {
   // CORS設定
   setResponseHeaders(event, {
@@ -12,9 +37,17 @@ export default defineEventHandler(async (event) => {
     queryCollection(event, 'aa').all()
   ])
 
-  // type フィールドを追加して返す
-  const kaomojiWithType = kaomoji.map(item => ({ ...item, type: 'kaomoji' as const }))
-  const aaWithType = aa.map(item => ({ ...item, type: 'aa' as const }))
+  // type フィールドを追加し、bodyからtextを抽出
+  const kaomojiWithType = kaomoji.map(item => ({
+    ...item,
+    text: extractTextFromBody(item.body),
+    type: 'kaomoji' as const
+  }))
+  const aaWithType = aa.map(item => ({
+    ...item,
+    text: extractTextFromBody(item.body),
+    type: 'aa' as const
+  }))
 
   return [...kaomojiWithType, ...aaWithType]
 })

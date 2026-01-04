@@ -4,13 +4,12 @@ export default defineContentConfig({
   collections: {
     // Kaomoji arts from shared arts directory
     kaomoji: defineCollection({
-      type: 'data',
+      type: 'page',
       source: {
-        include: '**/*.yml',
+        include: '**/*.md',
         cwd: '../arts/kaomoji'
       },
       schema: z.object({
-        text: z.string(),
         name: z.object({
           ja: z.string(),
           en: z.string()
@@ -22,13 +21,12 @@ export default defineContentConfig({
     }),
     // ASCII Art arts from shared arts directory
     aa: defineCollection({
-      type: 'data',
+      type: 'page',
       source: {
-        include: '**/*.yml',
+        include: '**/*.md',
         cwd: '../arts/aa'
       },
       schema: z.object({
-        text: z.string(),
         name: z.object({
           ja: z.string(),
           en: z.string()
