@@ -1,0 +1,76 @@
+name: New ASCII Art
+description: Submit a new ASCII Art (AA)
+title: "[AA] "
+labels: ["new-art", "aa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for submitting a new ASCII Art! Please fill out the form below.
+
+  - type: textarea
+    id: text
+    attributes:
+      label: ASCII Art
+      description: The ASCII art (use code block for proper formatting)
+      placeholder: |
+        　　 ∧_∧
+        　　( ´∀`)
+        　　(　　　)
+        　　│ │ │
+        　　(＿)＿)
+      render: text
+    validations:
+      required: true
+
+  - type: input
+    id: name-ja
+    attributes:
+      label: Name (Japanese)
+      description: Japanese name for this AA
+      placeholder: "モナー"
+    validations:
+      required: true
+
+  - type: input
+    id: name-en
+    attributes:
+      label: Name (English)
+      description: English name for this AA
+      placeholder: "Mona"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Select the category
+      options:
+        - character
+        - animal
+        - action
+        - emotion
+        - meme
+        - engineer
+        - other
+    validations:
+      required: true
+
+  - type: input
+    id: keywords
+    attributes:
+      label: Keywords
+      description: Comma-separated keywords for search
+      placeholder: "mona, 2ch, character"
+    validations:
+      required: true
+
+  - type: input
+    id: credit
+    attributes:
+      label: Credit (optional)
+      description: Original creator or source if known
+      placeholder: "2channel"
+    validations:
+      required: false
