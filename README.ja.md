@@ -12,7 +12,7 @@ https://moji-art.spherestacking.com/
 
 ### Raycast
 
-ASCII Art Search 拡張（公開準備中）
+[ASCII Art Search](https://github.com/raycast/extensions/tree/main/extensions/ascii-art-search) - Raycast からアスキーアートを検索・コピー
 
 ## 顔文字・アスキーアートの追加方法
 

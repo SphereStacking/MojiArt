@@ -5,9 +5,6 @@
     "docs"
   ],
   "scripts": {
-    "raycast:dev": "npm run dev --prefix raycast",
-    "raycast:build": "npm run build --prefix raycast",
-    "raycast:test": "npm run test --prefix raycast",
     "docs:dev": "npm run dev -w docs",
     "docs:build": "npm run build -w docs",
     "docs:generate": "npm run generate -w docs"
