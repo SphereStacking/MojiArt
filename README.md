@@ -12,7 +12,7 @@ https://moji-art.spherestacking.com/
 
 ### Raycast
 
-ASCII Art Search extension (coming soon)
+[ASCII Art Search](https://github.com/raycast/extensions/tree/main/extensions/ascii-art-search) - Search and copy ASCII art directly from Raycast
 
 ## How to Add Kaomoji/ASCII Art
 
